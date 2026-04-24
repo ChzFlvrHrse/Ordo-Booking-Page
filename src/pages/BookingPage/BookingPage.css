@@ -1,0 +1,52 @@
+.booking-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: #0b1220;
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-page__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.booking-page__glow--top {
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  height: 320px;
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.booking-page__glow--bottom {
+  bottom: 0;
+  right: 0;
+  width: 280px;
+  height: 280px;
+  background: rgba(34, 211, 238, 0.12);
+}
+
+.booking-page__card {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  height: min(820px, calc(100vh - 64px));
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(17, 26, 46, 0.95);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+}
+
+.booking-page__main {
+  padding: 48px;
+  overflow: auto;
+}

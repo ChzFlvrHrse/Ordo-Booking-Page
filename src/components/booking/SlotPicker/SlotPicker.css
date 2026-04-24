@@ -1,0 +1,239 @@
+.slot-picker__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.slot-picker__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  background: #223055;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 12px;
+}
+
+.slot-picker__title {
+  font-size: 26px;
+  font-weight: 600;
+  color: white;
+  letter-spacing: -0.04em;
+}
+
+.slot-picker__description {
+  margin-top: 6px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.7;
+}
+
+.slot-picker__tz {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1a2540;
+  padding: 8px 12px;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
+
+.slot-picker__tz-select {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.slot-picker__grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+}
+
+.slot-picker__days {
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1a2540;
+  padding: 12px;
+  overflow-y: auto;
+  max-height: 560px;
+}
+
+.slot-picker__days-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.slot-picker__day {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 2px;
+  transition: background 0.1s;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.slot-picker__day:hover {
+  background: #223055;
+}
+
+.slot-picker__day.is-active,
+.slot-picker__day.is-active:hover {
+  background: linear-gradient(135deg, #3b82f6, #22d3ee);
+  color: white;
+}
+
+.slot-picker__panel {
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1a2540;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  max-height: 560px;
+}
+
+.slot-picker__panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.slot-picker__panel-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.slot-picker__panel-tz {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 3px;
+}
+
+.slot-picker__count {
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.1);
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #93c5fd;
+}
+
+.slot-picker__message {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  padding: 40px 0;
+}
+
+.slot-picker__message.is-error {
+  color: #f87171;
+}
+
+.slot-picker__slots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-content: start;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+  padding-right: 6px;
+  margin-right: -6px;
+}
+
+.slot-picker__slot {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 14px 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: #111a2e;
+}
+
+.slot-picker__slot:hover {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: #223055;
+}
+
+.slot-picker__slot.is-active,
+.slot-picker__slot.is-active:hover {
+  border-color: transparent;
+  background: linear-gradient(135deg, #3b82f6, #22d3ee);
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.25);
+}
+
+.slot-picker__slot-time {
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.slot-picker__slot-meta {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 3px;
+}
+
+.slot-picker__slot.is-active .slot-picker__slot-meta {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.slot-picker__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  flex-shrink: 0;
+}
+
+.slot-picker__continue {
+  background: linear-gradient(135deg, #3b82f6, #22d3ee);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 11px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.slot-picker__continue:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.slot-picker__continue:disabled {
+  background: #223055;
+  color: rgba(255, 255, 255, 0.3);
+  cursor: not-allowed;
+}

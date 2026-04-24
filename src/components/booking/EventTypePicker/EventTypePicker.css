@@ -1,0 +1,107 @@
+.event-type-picker__title {
+  font-size: 26px;
+  font-weight: 600;
+  color: white;
+  letter-spacing: -0.04em;
+}
+
+.event-type-picker__subtitle {
+  margin-top: 8px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.7;
+}
+
+.event-type-picker__list {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event-type-picker__card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1a2540;
+  padding: 20px 22px;
+  cursor: pointer;
+  transition: all 0.15s;
+  color: inherit;
+}
+
+.event-type-picker__card:hover {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: #223055;
+  transform: translateY(-1px);
+}
+
+.event-type-picker__card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.event-type-picker__card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.event-type-picker__card-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  letter-spacing: -0.02em;
+}
+
+.event-type-picker__card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 999px;
+  background: #223055;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.event-type-picker__card-description {
+  margin-top: 6px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  line-height: 1.6;
+}
+
+.event-type-picker__card-chevron {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111a2e;
+  color: rgba(255, 255, 255, 0.45);
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.event-type-picker__card:hover .event-type-picker__card-chevron {
+  background: linear-gradient(135deg, #3b82f6, #22d3ee);
+  color: white;
+}
+
+.event-type-picker__message {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  padding: 60px 0;
+}
+
+.event-type-picker__message.is-error {
+  color: #f87171;
+}

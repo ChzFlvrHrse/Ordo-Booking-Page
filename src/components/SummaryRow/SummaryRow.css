@@ -1,0 +1,18 @@
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.summary-row__label {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.summary-row__value {
+  color: white;
+  font-weight: 500;
+  text-align: right;
+}
